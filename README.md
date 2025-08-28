@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Welcome to my Digital Realm
+# 👋 WELCOME TO MY DIGITAL REALM 🌐✨  
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=00D9FF&center=true&vCenter=true&width=435&lines=Web3+Developer+%7C+Blockchain+Enthusiast;Building+the+Decentralized+Future;Smart+Contract+Developer;DeFi+%26+NFT+Innovator;AI+%26+ML+Integration+Expert;Cyberpunk+UI+Designer" alt="Typing SVG" />
 
